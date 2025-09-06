@@ -6,5 +6,35 @@
         <link rel="" href="">
         <title></title>
     </head>
-    <body></body>
+
+    <body>
+        <header></header>
+        <div class="toolbar">
+            <form action="new-animal-form.html" method="GET">
+                <button type="submit">Add A Pal</button>
+            </form>
+                <label for="details">Get Details</label>
+                <select id="details" onchange="location = this.value;">
+                    <option value="">Select a Pal</option>
+                    <option value="details.html">Ein</option>
+                    <option value="details.html">Luna</option>
+                    <option value="details.html">Chopper</option>
+                    <option value="details.html">Gama</option>
+                    <option value="details.html">Hawk</option>
+                </select>
+            <a href="about.html">About us</a>    
+            <form action="/search" method="GET">
+                    <input type="search" name="q" placeholder="Search...">
+                    <button type="submit" aria-label="Search">
+                       <img src="images/Magnifying_glass_icon.svg" alt="Search" width="24" height="24">
+                </button>
+            </form>
+        </div>
+
+        <div class="card">
+            <img src="" alt="to be added">
+            <h3></h3>
+            <p></p>
+        </div>
+    </body>
 </html>
