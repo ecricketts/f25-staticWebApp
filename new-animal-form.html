@@ -3,18 +3,18 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <link rel="" href="">
-        <title></title>
+        <link rel="stylesheet" href="styles.css">
+        <title>Animal Friends Gallery | Add a New Pal</title>
     </head>
     <body>
-        <header></header>
+        <header><img src="images/banner.png" alt="a smiling dog"></header>
         <div class="toolbar">
+            <a href="index.html">Home</a>
             <form action="new-animal-form.html" method="GET">
                 <button type="submit">Add A Pal</button>
             </form>
-                <label for="details">Get Details</label>
                 <select id="details" onchange="location = this.value;">
-                    <option value="">Select a Pal</option>
+                    <option value="">Pal Details</option>
                     <option value="details.html">Ein</option>
                     <option value="details.html">Luna</option>
                     <option value="details.html">Chopper</option>
@@ -30,7 +30,7 @@
             </form>
         </div>
 
-        <form action="/upload" method="post" enctype="multipart/form-data">   
+        <form id="upload-form" action="/upload" method="post" enctype="multipart/form-data">   
             Pal Name:
             <input type="text" name="name"><br>
             Pal Title:
